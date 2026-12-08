@@ -1,17 +1,17 @@
 {
- "key": "afc3be15",
+ "key": "daf3318a",
  "stars": 10,
- "contributions": 589,
+ "contributions": 590,
  "repos": 6,
  "followers": 38,
  "languages": [
   [
    "Rust",
-   6115370
+   6441468
   ],
   [
    "Python",
-   1524662
+   1578939
   ],
   [
    "TypeScript",
@@ -118,9 +118,13 @@
    {
     "c": 3,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,8 +132,8 @@
   ]
  ],
  "streak": {
-  "current": 23,
-  "longest": 23
+  "current": 24,
+  "longest": 24
  },
  "pins": [
   {
