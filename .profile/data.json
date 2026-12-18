@@ -1,5 +1,5 @@
 {
- "key": "1515adad",
+ "key": "df60f60c",
  "stars": 11,
  "contributions": 640,
  "repos": 6,
@@ -133,9 +133,13 @@
    {
     "c": 13,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
