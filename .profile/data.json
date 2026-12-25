@@ -1,7 +1,7 @@
 {
- "key": "12deda78",
+ "key": "de34ed0d",
  "stars": 11,
- "contributions": 669,
+ "contributions": 670,
  "repos": 6,
  "followers": 37,
  "languages": [
@@ -133,15 +133,19 @@
    {
     "c": 1,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 40,
-  "longest": 40
+  "current": 41,
+  "longest": 41
  },
  "pins": [
   {
